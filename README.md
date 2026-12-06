@@ -1,6 +1,6 @@
 # Hi, I'm Trevor Turner
 
-College junior at Rutgers University–Newark with coursework in computer networking and operating systems. I build games and software on my own time, and I'm looking for a summer 2027 internship in game development or software engineering.
+I am a Senior at Rutgers University–Newark with coursework in computer networking and operating systems. I have worked on games and software on my own time, and I'm looking for a summer 2027 internship in game development or software engineering.
 
 ## What I'm working on
 
